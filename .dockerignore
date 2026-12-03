@@ -1,0 +1,7 @@
+# Allow-list: only what the image needs (keeps .env and secrets out)
+*
+!pyproject.toml
+!uv.lock
+!backend
+**/__pycache__
+**/.env

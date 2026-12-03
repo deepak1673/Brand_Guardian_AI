@@ -1,0 +1,39 @@
+[project]
+name = "complianceqapipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Deepak Javaji", email = "javajideepak@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "azure-identity>=1.27.1",
+    "azure-monitor-opentelemetry>=1.8.12",
+    "azure-search-documents>=12.1.0",
+    "azure-storage-blob>=12.31.1",
+    "fastapi>=0.165.0",
+    "firecrawl-py>=4.60.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.25",
+    "langsmith>=0.16.6",
+    "opentelemetry-instrumentation-fastapi>=0.66b3",
+    "pandas>=3.1.2",
+    "psycopg2-binary>=2.9.13",
+    "pydantic>=2.14.4",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.9",
+    "uvicorn>=0.55.0",
+    "yt-dlp>=2026.11.23",
+]
+
+[project.scripts]
+complianceqapipeline = "complianceqapipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
